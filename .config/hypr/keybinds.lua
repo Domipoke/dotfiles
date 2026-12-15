@@ -97,3 +97,7 @@ hl.bind(mainMod .. " + SHIFT + N", hl.dsp.exec_cmd(noctalia .. "notification-dnd
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd(noctalia .. "panel-toggle control-center notifications"), { description = "Open notifications" })
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd(noctalia .. "panel-toggle wallpaper"), { description = "Change wallpaper" })
 hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd(noctalia .. "panel-toggle noctalia/wallhaven:browser"), { description = "Toggle WallHaven" })
+hl.bind(mainMod .. " + SHIFT + R", hl.dsp.exec_cmd(noctalia .. "panel-toggle nilsonlinux/world-radio:Panel"), { description = "Toggle Radio" })
+
+-- Discord push to talk
+hl.bind("ugrave", hl.dsp.pass({ window = "class:^(discord)$" }), { non_consuming = true })

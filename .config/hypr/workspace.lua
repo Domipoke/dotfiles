@@ -19,7 +19,7 @@ hl.window_rule({
 
 hl.window_rule({
   name = "spotify",
-  match = {class = "^(Spotify)$"},
+  match = {class = "^(Spotify|spotifast)$"},
   workspace = "special:" .. music_workspace 
 })
 
@@ -28,18 +28,19 @@ hl.window_rule({
   match = {class = "com.obsproject.Studio"},
   workspace = "special:" .. obs_workspace 
 })
+if Browser ~= "firefox" then
+  hl.window_rule({
+    name = "Social installed with vivaldi",
+    match = {title = "WhatsApp Web|X|Instagram"},
+    workspace = "special:" .. social_workspace
+  })
 
-hl.window_rule({
-  name = "Social installed with vivaldi",
-  match = {title = "WhatsApp Web|X|Instagram"},
-  workspace = "special:" .. social_workspace
-})
-
-hl.window_rule({
-  name = "telegram",
-  match = {class = "org.telegram.desktop"},
-  workspace = "special:" .. social_workspace
-})
+  hl.window_rule({
+    name = "telegram",
+    match = {class = "org.telegram.desktop"},
+    workspace = "special:" .. social_workspace
+  })
+end
 
 --hl.window_rule({
 --  name = "vivaldi",

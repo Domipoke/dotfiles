@@ -19,8 +19,9 @@ hl.on("hyprland.start", function()
     -- For screen sharing
     hl.exec_cmd("systemctl --user import-environment")
 
-    hl.exec_cmd("~/.config/hypr/scripts/screensharing.sh")
-    hl.exec_cmd("xwaylandvideobridge")
+    --hl.exec_cmd("~/.config/hypr/scripts/screensharing.sh")
+    
+  hl.exec_cmd("xwaylandvideobridge")
 
     -- Bluetooth
     -- hl.exec_cmd("blueman-applet") -- Make sure you have installed blueman
@@ -36,4 +37,5 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("kded6")
     hl.exec_cmd("kbuildsycoca6")
     hl.exec_cmd("noctalia")
+
 end)

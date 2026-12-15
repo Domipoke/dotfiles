@@ -12,8 +12,8 @@ if [ "$EUID" -eq 0 ]; then
     exit 1
 fi
 FILE="$(pwd)/.config/hypr/config.lua"
-installer_flags="--needed --noconfirm"
-flagDesc="--needed check if already installed and skip it" 
+installer_flags="--noconfirm"
+# flagDesc="--needed check if already installed and skip it" 
 flagDesc="--noconfirm disable the prompt of y/n, need to install so the response is yes always. This script asks confirm when it has to install optional addon." 
 print "This installer run pacman and yay installation with the following flags: "
 print $installer_flags
@@ -177,7 +177,7 @@ while true; do
             ;;
     esac
 done
-sudo pacman -S ttf-jetbrains-mono-nerd ttf-firacode-nerd ttf-firacode-nerd $installer_flags
+sudo pacman -S ttf-jetbrains-mono-nerd ttf-jetbrains-mono $installer_flags
 
 while true; do
     read -p "Do you want to install vlc? (y/n): " choice

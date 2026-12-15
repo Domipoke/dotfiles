@@ -1,6 +1,6 @@
 local reset = "reset"
 local hub =  "Hub"
-
+local test = "Test"
 local social = "App" -- Now is S as "start"
 local music = "Music"
 local share = "Share"
@@ -11,14 +11,16 @@ local realme_move = "Realme Move"
 hl.bind(mainMod .. " + code:" .. NUM_KEYS[10].code, hl.dsp.submap(hub), { description = "Select submap: "..hub })
 
 hl.define_submap(hub, function ()
-    hl.bind("S", hl.dsp.submap(social), { description = "Select submap: "..social})
-    hl.bind("K", hl.dsp.submap(share), { description = "Select submap: "..share})
-    hl.bind("M", hl.dsp.submap(music), { description = "Select submap: "..music})
+    hl.bind("S", hl.dsp.submap(social), { description = "Select submap: "..social })
+    hl.bind("K", hl.dsp.submap(share), { description = "Select submap: "..share })
+    hl.bind("M", hl.dsp.submap(music), { description = "Select submap: "..music })
     if PHONE_AS_DISPLAY then
-      hl.bind("R", hl.dsp.submap(realme), { description = "Select submap: "..realme})
+      hl.bind("R", hl.dsp.submap(realme), { description = "Select submap: "..realme })
     end
     hl.bind("Escape", hl.dsp.submap(reset), { description = "Return to default submap" })
 end)
+
+-- Test
 
 -- Start
 
@@ -32,17 +34,17 @@ hl.define_submap(social, function ()
       hl.dispatch(hl.dsp.exec_cmd(X))
       hl.dispatch(hl.dsp.submap(reset))
     end, { description = social..": Run X" })
-
-    hl.bind("D", function ()
-      hl.dispatch(hl.dsp.exec_cmd(Discord))
-      hl.dispatch(hl.dsp.submap(reset))
-    end, { description = social..": Run Discord" })
-
+    
     hl.bind("W", function ()
       hl.dispatch(hl.dsp.exec_cmd(Whatsapp))
       hl.dispatch(hl.dsp.submap(reset))
     end, { description = social..": Run WhatsApp"})
 
+    hl.bind("D", function ()
+      hl.dispatch(hl.dsp.exec_cmd(Discord))
+      hl.dispatch(hl.dsp.submap(reset))
+    end, { description = social..": Run Discord" })
+    
     hl.bind("S", function ()
       hl.dispatch(hl.dsp.exec_cmd(Spotify))
       hl.dispatch(hl.dsp.submap(reset))

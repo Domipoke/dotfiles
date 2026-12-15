@@ -45,6 +45,10 @@ hl.window_rule({
     opacity = inFocusOpacity .. " " .. notInFocusOpacity,
     match = { title = "^.*().*$" }
 })
+hl.window_rule({
+    opacity = "1",
+    match = { title = "^((.*Twitch.*)|(.*YouTube.*))" },
+})
 
 hl.window_rule({
     opacity = "0.80",
@@ -76,9 +80,9 @@ hl.window_rule({
     no_focus = 1,
     max_size = { 1, 1 },
     no_blur = 1,
-    match = { class = "^(xwaylandvideobridge)$" }
+    match = { class = "^(xwaylandvideobridge)$" },
+    name = "xwaylandvideobridge-hide"
 })
-
 
 
 -- Picture in Picture
@@ -88,7 +92,7 @@ hl.window_rule({
     opacity = "1.0",
     pin = true,
     match = {
-        title = "(Picture in picture)|(Discord Popout)"
+        title = "(Picture in picture)|(Discord Popout)|(Picture-in-Picture)"
     }
 })
 
@@ -148,11 +152,29 @@ hl.window_rule({
 })
 
 hl.window_rule({opacity = 1, match = {title = "Mindustry"}})
-hl.window_rule({opacity=1, match = {title = "^Minecraft.*"}})
+hl.window_rule({
+  idle_inhibit = "always",
+  opacity=1,
+  render_unfocused=true,
+  match = {title = "^Minecraft.*"}
+})
 
 hl.window_rule({
   size = {900, 500},
   center = true,
   float = true,
   match = {class = "fdm"},
+})
+
+hl.window_rule({
+  match = {title="phoneshareaudio"}
+})
+
+-- A javafx App
+hl.window_rule({
+  opacity= 1,
+  name = "gestore-aule-no-shadow",
+  match = { title = "^Gestore prenotazioni aule$" },
+  no_shadow = true,
+  no_blur = true,
 })

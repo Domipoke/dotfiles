@@ -40,7 +40,8 @@ hl.config({
             size = 3,
             passes = 1,
             vibrancy = 0.1696
-        }
+        },
+        screen_shader = "./frag/vibrance.frag"
 
     }
 })

@@ -1,14 +1,8 @@
 {
-  "workspace": {
-    "library": [
-      "/usr/local/share/hypr/stubs"
-    ]
-  },
-  "diagnostics": {
-    "globals": [
-      "hl",
-      "mainMod",
-      "noctalia"
-    ]
-  }
+    "workspace": {
+        "library": ["/usr/share/hypr/stubs"]
+    },
+    "diagnostics": {
+        "globals": ["hl", "mainMod", "noctalia"]
+    }
 }

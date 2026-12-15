@@ -26,6 +26,10 @@
          "enabled": false
       }
    },
+   "favorites": [
+      "scripts:Scrcpy.scrcpy-audio-toggle.sh",
+      "clipboard:history"
+   ],
    "providers": {
       "@HenriChabrand/store.raycast.notion": {
          "preferences": {
@@ -117,7 +121,7 @@
                "enabled": true
             },
             "power-off": {
-               "enabled": false
+               "enabled": true
             },
             "reboot": {
                "enabled": false

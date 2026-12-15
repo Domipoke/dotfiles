@@ -85,6 +85,14 @@ require("hub")
 -- ##################
 require("vicinae")
 
+-- ##################
+-- ### VIVID FRAG ###
+-- ##################
+--hl.config({
+--  decoration = {
+ --   screen_shader = "./frag/vivid.frag",
+--  },
+--})
 
 -- For Noctalia Color templates
 require("noctalia").apply_theme()

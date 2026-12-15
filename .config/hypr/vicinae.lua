@@ -16,3 +16,4 @@ end)
 hl.bind(mainMod .. " + Backslash", function ()
   hl.dispatch(hl.dsp.exec_cmd("vicinae toggle"))
 end)
+

@@ -13,12 +13,13 @@ NUM_KEYS = {
 }
 -- Turn on/off features
 NVIDIA_OPTIONS_ENABLED = true
-PHONE_AS_DISPLAY = false
+PHONE_AS_DISPLAY = true
 
 -- PATHS
 HOME = "/home/domenico/"
-DOTFILES_FOLDER = "/home/domenico/mnt/code/dotfiles" 
-ICC = DOTFILES_FOLDER.."/CalibrateDisplayProfile.icc" -- Emulates windows' color palette
+DOTFILES_FOLDER = "/home/domenico/mnt/code/dotfiles"
+ICC = "/Windows/Windows/System32/spool/drivers/color/sRGB Color Space Profile.icm" 
+-- ICC = DOTFILES_FOLDER.."/CalibrateDisplayProfile-1.icc" -- Emulates windows' color palette
 hypr_folder = DOTFILES_FOLDER .. "/.config/hypr"
 scripts_folder = hypr_folder .. "/scripts"
 -- DEFAULT APPS
@@ -32,9 +33,17 @@ Browser = "vivaldi"
 Editor = "code"
 Spotify = "spotify"
 
-Instagram="vivaldi --app-id=akpamiohjfcnimfljfndmaldlcfphjmp"
-X="vivaldi --app-id=lodlkdfmihgonocnmddehnfgiljnadcf"
-Whatsapp="vivaldi --app-id=hnpfjngllnobngcgfapefoaidbinmjnm"
+if Browser == "vivaldi" then 
+  Instagram="vivaldi --app-id=akpamiohjfcnimfljfndmaldlcfphjmp"
+  X="vivaldi --app-id=lodlkdfmihgonocnmddehnfgiljnadcf"
+  Whatsapp="vivaldi --app-id=hnpfjngllnobngcgfapefoaidbinmjnm"
+elseif Browser == "firefox" then
+  Instagram="firefox https://instagram.com"
+  X="firefox https://x.com"
+  Whatsapp="firefox https://web.whatsapp.com"
+end
+
 Discord="vesktop"
+
 
 
