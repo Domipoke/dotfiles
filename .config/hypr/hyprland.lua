@@ -1,11 +1,5 @@
 require("config")
 
--- Setup gestures
-hl.gesture({
-    fingers = 3,
-    direction = "horizontal",
-    action = "workspace"
-})
 -- Some config
 hl.config({
     dwindle = {
@@ -23,6 +17,8 @@ hl.config({
     },
 })
 
+-- Setup gestures
+require("gestures")
 -- Load monitors config
 require("monitors")
 
