@@ -43,7 +43,7 @@ elseif Browser == "firefox" then
   Whatsapp="firefox https://web.whatsapp.com"
 end
 
-Discord="vesktop"
+Discord="discord"
 
 
 

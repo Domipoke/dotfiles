@@ -1,4 +1,4 @@
-require("colors")
+local colors = require("colors")
 
 hl.config({
     general = {
@@ -7,8 +7,8 @@ hl.config({
         border_size = 2,
         -- # https://wiki.hyprland.org/Configuring/Variables/#variable-types for info about colors
         col = {
-            active_border = primary,
-            inactive_border = on_primary
+            active_border = colors.primary,
+            inactive_border = colors.on_primary
         },
 
         -- # Set to true enable resizing windows by clicking and dragging on borders and gaps
@@ -31,7 +31,7 @@ hl.config({
             enabled = true,
             range = 4,
             render_power = 3,
-            color = background,
+            color = colors.background,
         },
 
         -- # https://wiki.hyprland.org/Configuring/Variables/#blur
